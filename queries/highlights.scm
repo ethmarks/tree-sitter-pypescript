@@ -4,11 +4,11 @@
 
 (num) @number
 
-(ident) @variable
+(ident) @function.builtin
 
-(valve) @property
+(valve) @variable
 
-(keyword) @keyword.builtin
+(keyword) @keyword
 
 [
   "<|"
